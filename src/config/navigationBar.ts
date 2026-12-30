@@ -37,9 +37,9 @@ export interface NavData {
 export const navigationBarData: NavData = {
 	logo: {
 		src: '/logo.svg',
-		alt: 'CAEPPERU Piura 2027',
-		text: 'CAEPPERU Piura 2027',
-		text_s: 'Piura'
+		alt: 'CAEPPERU Arequipa 2027',
+		text: 'CAEPPERU Arequipa 2027',
+		text_s: 'Arequipa'
 	},
 	navItems: [
 		{ name: 'Inicio', link: '/' },
